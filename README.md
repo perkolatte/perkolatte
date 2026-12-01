@@ -4,6 +4,9 @@ IT systems engineer in San Francisco. 10+ years running IT at fast-growing tech 
 
 **Work:** Okta (Terraform, SCIM, MFA policy) · Jamf Pro and Intune · Tines and Slack automation · Intercom Fin AI agent · Google Workspace · SOC 2 evidence and access reviews
 
+#### Projects
+- **[okta-tf-import](https://github.com/perkolatte/okta-tf-import):** generates Terraform import blocks for an existing Okta org. Tested end to end against a live org: clean import, zero-diff second plan.
+
 **Open source:** I fix bugs in the tools IT teams rely on.
 
 #### Merged
