@@ -12,6 +12,7 @@ IT systems engineer in San Francisco. 10+ years running IT at fast-growing tech 
 #### Merged
 - **Snipe-IT:** [Apple release dates from appledb.dev](https://github.com/grokability/snipe-it/pull/20148), [model matching on sync](https://github.com/grokability/snipe-it/pull/20154), [DB_DUMP_SKIP_SSL](https://github.com/grokability/snipe-it/pull/20156), [API QR URL](https://github.com/grokability/snipe-it/pull/20157), [DB_DUMP_SINGLE_TRANSACTION](https://github.com/grokability/snipe-it/pull/20166)
 - **Fleet:** [return to the host list you came from after deleting a host](https://github.com/fleetdm/fleet/pull/59777)
+- **Installomator:** [NVivo app name](https://github.com/Installomator/Installomator/pull/3674), [Resilio Sync download path](https://github.com/Installomator/Installomator/pull/3696), [ownCloud from GitHub releases](https://github.com/Installomator/Installomator/pull/3693)
 - **Ansible community.general:** [ldap_search scope docs](https://github.com/ansible-collections/community.general/pull/13349)
 
 #### In review
