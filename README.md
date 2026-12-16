@@ -12,13 +12,14 @@ IT systems engineer in San Francisco. 10+ years running IT at fast-growing tech 
 
 #### Merged
 - **Snipe-IT:** [Apple release dates from appledb.dev](https://github.com/grokability/snipe-it/pull/20148), [model matching on sync](https://github.com/grokability/snipe-it/pull/20154), [DB_DUMP_SKIP_SSL](https://github.com/grokability/snipe-it/pull/20156), [API QR URL](https://github.com/grokability/snipe-it/pull/20157), [DB_DUMP_SINGLE_TRANSACTION](https://github.com/grokability/snipe-it/pull/20166)
-- **Fleet:** [return to the host list you came from after deleting a host](https://github.com/fleetdm/fleet/pull/59777)
-- **Installomator:** [NVivo app name](https://github.com/Installomator/Installomator/pull/3674), [Resilio Sync download path](https://github.com/Installomator/Installomator/pull/3696), [ownCloud from GitHub releases](https://github.com/Installomator/Installomator/pull/3693)
+- **Fleet:** [return to the host list you came from after deleting a host](https://github.com/fleetdm/fleet/pull/59777), [zero-touch (ADE) devices no longer stall in Setup Assistant on dropped enrollment commands](https://github.com/fleetdm/fleet/pull/60626)
+- **Installomator:** [15 merged label fixes](https://github.com/Installomator/Installomator/pulls?q=is%3Apr+is%3Amerged+author%3Aperkolatte)
+- **Mac security and compliance:** [NIST mSCP #878](https://github.com/usnistgov/macos_security/pull/878), [Maester #2858](https://github.com/maester365/maester/pull/2858), [JamfUploader #429](https://github.com/grahampugh/jamf-upload/pull/429), [Baseline #135](https://github.com/SecondSonConsulting/Baseline/pull/135)
 - **Ansible community.general:** [ldap_search scope docs](https://github.com/ansible-collections/community.general/pull/13349)
 
 #### In review
 - **Identity:** Okta Terraform provider ([#3040](https://github.com/okta/terraform-provider-okta/pull/3040), [#3041](https://github.com/okta/terraform-provider-okta/pull/3041), [#3042](https://github.com/okta/terraform-provider-okta/pull/3042), [#3050](https://github.com/okta/terraform-provider-okta/pull/3050), [#3057](https://github.com/okta/terraform-provider-okta/pull/3057)), Okta Go SDK ([#619](https://github.com/okta/okta-sdk-golang/pull/619), [#620](https://github.com/okta/okta-sdk-golang/pull/620)), [authentik #28087](https://github.com/goauthentik/authentik/pull/28087), [Ansible microsoft.ad](https://github.com/ansible-collections/microsoft.ad/pulls?q=author%3Aperkolatte)
-- **Mac and device management:** [Installomator labels](https://github.com/Installomator/Installomator/pulls?q=author%3Aperkolatte), [Jamf Pro Terraform provider #1237](https://github.com/deploymenttheory/terraform-provider-jamfpro/pull/1237), [JamfUploader #429](https://github.com/grahampugh/jamf-upload/pull/429), [IntuneCD #275](https://github.com/almenscorner/IntuneCD/pull/275)
-- **Compliance:** [NIST macOS Security Compliance Project](https://github.com/usnistgov/macos_security/pulls?q=author%3Aperkolatte), [Prowler: SOC 2 for Okta](https://github.com/prowler-cloud/prowler/pull/13545), [Maester #2858](https://github.com/maester365/maester/pull/2858)
+- **Mac and device management:** [Jamf Pro Terraform provider #1237](https://github.com/deploymenttheory/terraform-provider-jamfpro/pull/1237), [IntuneCD #275](https://github.com/almenscorner/IntuneCD/pull/275)
+- **Compliance:** [NIST macOS Security Compliance Project](https://github.com/usnistgov/macos_security/pulls?q=author%3Aperkolatte), [Prowler: SOC 2 for Okta](https://github.com/prowler-cloud/prowler/pull/13545)
 
 [LinkedIn](https://www.linkedin.com/in/perkolatte/)
