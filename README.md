@@ -12,7 +12,7 @@ IT systems engineer in San Francisco. 10+ years running IT at fast-growing tech 
 
 #### Merged
 - **Snipe-IT:** [Apple release dates from appledb.dev](https://github.com/grokability/snipe-it/pull/20148), [model matching on sync](https://github.com/grokability/snipe-it/pull/20154), [DB_DUMP_SKIP_SSL](https://github.com/grokability/snipe-it/pull/20156), [API QR URL](https://github.com/grokability/snipe-it/pull/20157), [DB_DUMP_SINGLE_TRANSACTION](https://github.com/grokability/snipe-it/pull/20166)
-- **Fleet:** [return to the host list you came from after deleting a host](https://github.com/fleetdm/fleet/pull/59777), [zero-touch (ADE) devices no longer stall in Setup Assistant on dropped enrollment commands](https://github.com/fleetdm/fleet/pull/60626)
+- **Fleet:** [return to the host list you came from after deleting a host](https://github.com/fleetdm/fleet/pull/59777), [zero-touch (ADE) devices no longer stall in Setup Assistant on dropped enrollment commands](https://github.com/fleetdm/fleet/pull/60626), [Linux disk encryption key escrow without MDM](https://github.com/fleetdm/fleet/pull/61961)
 - **Installomator:** [15 merged label fixes](https://github.com/Installomator/Installomator/pulls?q=is%3Apr+is%3Amerged+author%3Aperkolatte)
 - **Mac security and compliance:** [NIST mSCP #878](https://github.com/usnistgov/macos_security/pull/878), [Maester #2858](https://github.com/maester365/maester/pull/2858), [JamfUploader #429](https://github.com/grahampugh/jamf-upload/pull/429), [Baseline #135](https://github.com/SecondSonConsulting/Baseline/pull/135)
 - **Ansible community.general:** [ldap_search scope docs](https://github.com/ansible-collections/community.general/pull/13349)
